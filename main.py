@@ -2,9 +2,9 @@
 
 
 def ispalindrome(p):
-
-    # votre code ici
-    
+    for c in p
+        if (p[::-1]) is p):
+            return True
     return False
 
 #### Fonction principale
